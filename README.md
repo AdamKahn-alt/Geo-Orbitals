@@ -31,7 +31,7 @@ The proposal outlines Home, About Us, Services, Projects, and Contact pages,
 including a client-side service request form. The following items still need
 to be supplied and approved by the company before publication:
 
-- Company profile, mission, vision, and approved team information.
+- Approved company background, mission, vision, and team information.
 - Final service descriptions and approved project details and photographs.
 - Official address, telephone numbers, email, and WhatsApp number.
 - Preferred domain and any other final brand guidance.

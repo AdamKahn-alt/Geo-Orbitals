@@ -18,8 +18,8 @@ function Footer() {
           <div>
             <AppLogo light />
             <p className="mt-5 max-w-sm text-sm leading-6 text-blue-100">
-              Construction, engineering, surveying and geospatial services
-              grounded in practical project needs.
+              We provide construction, engineering, surveying and geospatial
+              services for a range of project needs.
             </p>
             <p className="mt-5 flex items-center gap-2 text-sm text-blue-100">
               <IoLocationOutline
@@ -55,9 +55,10 @@ function Footer() {
           </nav>
 
           <div className="rounded-xl border border-white/15 bg-white/5 p-5 sm:p-6">
-            <p className="text-lg font-semibold">Planning a project?</p>
+            <p className="text-lg font-semibold">Need a quote?</p>
             <p className="mt-2 text-sm leading-6 text-blue-100">
-              Tell us what you need and prepare a quotation request for WhatsApp.
+              Tell us about the work. We’ll prepare a WhatsApp message for you
+              to review and send.
             </p>
             <a
               href="#contact"

@@ -18,25 +18,24 @@ function About() {
               id="about-title"
               className="max-w-xl text-3xl font-bold leading-tight tracking-tight text-brand-950 sm:text-4xl lg:text-5xl"
             >
-              Insight and expertise for work that moves communities forward.
+              We bring practical expertise to every project.
             </h2>
             <p className="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg sm:leading-8">
-              Established in 2022 and based in Port Harcourt, Geo-Orbitals
-              Global Resources Limited brings together services across
+              Established in 2022 and based in Port Harcourt, we work across
               construction, civil engineering, surveying, geospatial
               information, soil investigation, procurement and logistics.
             </p>
             <p className="mt-4 max-w-xl text-base leading-7 text-muted">
-              The company profile describes an approach grounded in creative
-              ideas, evolving technologies and proven methodologies—supporting
-              project needs from understanding the site to delivering the work.
+              We bring creative thinking, current technology and proven
+              methods to the work—from understanding site conditions to
+              carrying out the project.
             </p>
 
             <a
               href="#services"
               className="mt-8 inline-flex items-center gap-3 rounded-sm text-sm font-bold text-brand-800 transition-colors hover:text-brand-600"
             >
-              Discover our services
+              See how we can help
               <span aria-hidden="true" className="text-lg">
                 &rarr;
               </span>

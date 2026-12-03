@@ -62,11 +62,11 @@ function Contact() {
             id="contact-title"
             className="text-3xl font-bold leading-tight tracking-tight text-brand-950 sm:text-4xl lg:text-5xl"
           >
-            Tell us about your project
+            Tell us what you’re working on
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-muted sm:text-lg">
-            Share a few details about the work you need. We’ll prepare a
-            WhatsApp message for you to review and send.
+            Fill in the details below and we’ll put them into a WhatsApp
+            message for you to review before sending.
           </p>
         </div>
 
@@ -84,12 +84,12 @@ function Contact() {
               Request a quotation
             </p>
             <h3 className="mt-4 max-w-sm text-2xl font-bold leading-snug sm:text-3xl">
-              A clearer brief is a great place to start.
+              Let’s start with what you need.
             </h3>
             <p className="mt-4 max-w-md text-sm leading-6 text-blue-100 sm:text-base sm:leading-7">
-              Tell us what service you need, where the project is, and what
-              you’re looking to achieve. Your details will be added to a message
-              addressed to our temporary WhatsApp line.
+              Tell us which service you need, where the project is, and what
+              you’d like us to do. We’ll prepare your details as a WhatsApp
+              message that you can check before sending.
             </p>
 
             <div className="mt-8 rounded-xl border border-white/15 bg-white/5 p-5">
@@ -270,7 +270,7 @@ function Contact() {
                   id="quote-details"
                   name="details"
                   rows="5"
-                  placeholder="Describe the work, requirements, or any useful details."
+                  placeholder="What work do you need done? Include any useful requirements or details."
                   required
                   maxLength={3000}
                   onChange={clearPreparedMessage}

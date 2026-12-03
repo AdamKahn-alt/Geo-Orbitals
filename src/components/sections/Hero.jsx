@@ -30,9 +30,9 @@ function Hero() {
           </h1>
 
           <p className="mt-7 max-w-xl text-base leading-7 text-blue-100 sm:text-lg sm:leading-8">
-            Construction, civil engineering, surveying and geotechnical
-            services—delivered with a focus on quality, practical solutions and
-            the needs of every project.
+            We handle construction, civil engineering, surveying and
+            geotechnical work. Our focus is on understanding each project and
+            delivering practical, quality solutions.
           </p>
 
           <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">

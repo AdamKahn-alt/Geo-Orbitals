@@ -4,27 +4,27 @@ const questions = [
   {
     question: "What services can I ask about?",
     answer:
-      "Geo-Orbitals lists building and civil construction, surveying and geospatial services, soil and geotechnical services, oil, gas and marine, procurement and logistics, and testing and environmental services. Use the service selector in the quote form to choose the closest match, or select Other.",
+      "We work in building and civil construction, surveying and geospatial services, soil and geotechnical services, oil, gas and marine, procurement and logistics, and testing and environmental services. Choose the closest match in the quote form, or select Other.",
   },
   {
     question: "What should I include in a quote request?",
     answer:
-      "Include your name and contact details, the service you need, the project location, and a clear description of the work. You can also add your company or organization if applicable.",
+      "Tell us your name and how to reach you, which service you need, where the project is, and what work you have in mind. You can also include your company or organization.",
   },
   {
     question: "Does the website send my request automatically?",
     answer:
-      "No. The form prepares a message in WhatsApp for you to review. You need to press Send in WhatsApp to submit your request. The website does not store or send the form data.",
+      "No. We prepare your details as a WhatsApp message for you to review. To send your request to us, open the message in WhatsApp and press Send. This website does not store or send your information.",
   },
   {
     question: "Can I ask about a service that is not listed?",
     answer:
-      "Yes. Choose Other in the service selector and describe what you need in the project details field. The team can review your enquiry when you send the WhatsApp message.",
+      "Yes. Choose Other in the service selector and tell us what you need in the project details field. We’ll review your enquiry when you send us the WhatsApp message.",
   },
   {
     question: "Where is Geo-Orbitals based?",
     answer:
-      "The company profile lists its headquarters in Port Harcourt, Rivers State, Nigeria. Include your project location in the enquiry so the team has the context needed to respond.",
+      "We’re based in Port Harcourt, Rivers State, Nigeria. Please include your project location in your enquiry.",
   },
 ];
 
@@ -46,17 +46,17 @@ function Support() {
               id="support-title"
               className="max-w-lg text-3xl font-bold leading-tight tracking-tight text-brand-950 sm:text-4xl lg:text-5xl"
             >
-              Here to help you get started.
+              How can we help?
             </h2>
             <p className="mt-5 max-w-lg text-base leading-7 text-muted sm:text-lg">
-              Find answers about our services and what to expect when you send
-              a project enquiry.
+              Have a question about our services or requesting a quote? Start
+              here.
             </p>
             <a
               href="#contact"
               className="mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-brand-800 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-brand-900"
             >
-              Ask about your project
+              Talk to us about your project
               <IoArrowForward aria-hidden="true" className="h-5 w-5" />
             </a>
           </div>

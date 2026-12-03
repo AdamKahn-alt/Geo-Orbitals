@@ -30,10 +30,9 @@ function Projects() {
             Experience built across project teams.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-7 text-blue-100 sm:text-lg sm:leading-8">
-            Geo-Orbitals’ company profile notes that its professionals have
-            contributed to teams delivering construction and other projects.
-            We’re preparing approved case studies so the work featured here is
-            specific, accurate, and properly represented.
+            Our team members have contributed to project teams in construction
+            and related fields. We’ll add examples here once the details are
+            approved for publication.
           </p>
 
           <a

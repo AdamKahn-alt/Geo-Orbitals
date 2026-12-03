@@ -12,42 +12,42 @@ const services = [
     number: "01",
     title: "Building & Civil Construction",
     description:
-      "Building construction, structural works and maintenance, alongside civil works for infrastructure.",
+      "We handle building construction, structural works, maintenance and civil works.",
     icon: IoConstructOutline,
   },
   {
     number: "02",
     title: "Surveying & Geospatial",
     description:
-      "Site surveying, positioning and Geographical Information System (GIS) services.",
+      "We carry out site surveys, positioning and Geographical Information System (GIS) work.",
     icon: IoMapOutline,
   },
   {
     number: "03",
     title: "Soil & Geotechnical",
     description:
-      "Soil investigation and testing to help assess ground conditions for construction projects.",
+      "We investigate and test soil to assess ground conditions for construction projects.",
     icon: IoEarthOutline,
   },
   {
     number: "04",
     title: "Oil, Gas & Marine",
     description:
-      "Oil and gas materials and equipment supply, with marine-related project support.",
+      "We supply oil and gas materials and equipment, and provide marine-related services.",
     icon: IoBoatOutline,
   },
   {
     number: "05",
     title: "Procurement & Logistics",
     description:
-      "General contracting, procurement and supplies, including oil tools and equipment.",
+      "We provide general contracting, procurement and supplies, including oil tools and equipment.",
     icon: IoCubeOutline,
   },
   {
     number: "06",
     title: "Testing & Environmental",
     description:
-      "Testing services, waste disposal and related environmental services.",
+      "Our work includes testing, waste disposal and related environmental services.",
     icon: IoFlaskOutline,
   },
 ];
@@ -70,11 +70,11 @@ function Services() {
             id="services-title"
             className="text-3xl font-bold leading-tight tracking-tight text-brand-950 sm:text-4xl lg:text-5xl"
           >
-            Practical expertise for complex projects
+            Services to support your project
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-muted sm:text-lg">
-            From site investigation and surveying to construction and supply,
-            explore the services Geo-Orbitals Global Resources Limited offers.
+            We work across construction, surveying, soil investigation and
+            supply. Explore our services and find the right place to start.
           </p>
         </div>
 
@@ -104,9 +104,9 @@ function Services() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-xl bg-brand-950 px-6 py-7 text-white sm:flex-row sm:items-center sm:px-8 lg:mt-12">
           <div>
-            <p className="text-lg font-semibold">Have a project in mind?</p>
+            <p className="text-lg font-semibold">Need help with a project?</p>
             <p className="mt-1 text-sm text-blue-100">
-              Get in touch to discuss the service you need.
+              Tell us what you need and we’ll discuss the next step.
             </p>
           </div>
           <a
